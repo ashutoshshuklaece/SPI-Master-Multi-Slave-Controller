@@ -75,7 +75,7 @@ The following waveform screenshots demonstrate the design's operation. Add your 
 
 ### 5. Functional Verification Results
 
-![Verification results](Waveforms/5_verification_result.png)
+![Verification results](Waveforms/5_Verification_Result.png)
 
 ## Project Directory Structure
 
